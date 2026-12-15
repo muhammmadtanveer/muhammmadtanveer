@@ -3,13 +3,13 @@
 ### Final-Year BS Information Technology Student · Data Systems & Marketing Automation
 
 <p>
-  <img src="https://img.shields.io/badge/CGPA-3.87%20%2F%204.00-0F766E?style=flat-square&logo=academia&logoColor=white" alt="CGPA 3.87 out of 4.00" />
+  <img src="https://img.shields.io/badge/CGPA-3.89%20%2F%204.00-0F766E?style=flat-square&logo=academia&logoColor=white" alt="CGPA 3.89 out of 4.00" />
   <img src="https://img.shields.io/badge/Focus-Data%20%26%20Automation-2563EB?style=flat-square&logo=python&logoColor=white" alt="Data and automation focus" />
   <img src="https://img.shields.io/badge/Location-Pakistan%20%7C%20Remote-16A34A?style=flat-square&logo=googlemaps&logoColor=white" alt="Pakistan and remote" />
   <img src="https://img.shields.io/badge/Featured%20by-Google%20Pakistan-4285F4?style=flat-square&logo=google&logoColor=white" alt="Featured by Google Pakistan" />
 </p>
 
-I am a final-year **BS Information Technology** student with a **3.87 CGPA**, focused on building dependable, explainable data and automation systems. Alongside my studies, I have delivered **70+ global projects** across CRM architecture, API integration, workflow automation, and data-driven growth operations.
+I am a final-year **BS Information Technology** student with a **3.89 CGPA**, focused on building dependable, explainable data and automation systems. Alongside my studies, I have delivered **70+ global projects** across CRM architecture, API integration, workflow automation, and data-driven growth operations.
 
 My academic interests sit at the intersection of **software systems, data analytics, responsible automation, and decision-support tools**. I am preparing for a Master’s programme where I can deepen this work through rigorous study and applied research.
 
@@ -17,6 +17,7 @@ My academic interests sit at the intersection of **software systems, data analyt
 
 | Project | What it demonstrates |
 |---|---|
+| [CommentPulse](https://github.com/muhammmadtanveer/commentpulse) | Live comment-intelligence product for Facebook & Instagram: topics, repeated questions, gist summaries and predictions |
 | [Campaign Intelligence Lab](https://github.com/muhammmadtanveer/campaign-intelligence-lab) | KPI analytics, A/B-test readouts, anomaly detection, reproducible reporting |
 | [CRM Webhook Reliability Lab](https://github.com/muhammmadtanveer/crm-webhook-reliability-lab) | HMAC verification, idempotency, event validation, operational routing |
 | [Privacy-Aware Data Profiler](https://github.com/muhammmadtanveer/privacy-aware-data-profiler) | Data quality, potential PII detection, risk scoring, safe-data workflows |
@@ -37,9 +38,6 @@ Google Analytics · Meta Ads Manager · Meta Pixel · A/B testing · Incremental
 ## Applied Impact
 
 - **70+** client projects delivered across the US and Europe
-- **4.2×** average ROAS achieved for e-commerce clients
-- **28%** reduction in CPC through data-led A/B testing
-- **65%** average organic-engagement growth within 90 days
 - Featured by **Google Pakistan** and **DigiSkills.pk**
 - **12+** certifications across Google, LinkedIn, and HubSpot learning programmes
 

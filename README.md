@@ -9,16 +9,16 @@
   <img src="https://img.shields.io/badge/Featured%20by-Google%20Pakistan-4285F4?style=flat-square&logo=google&logoColor=white" alt="Featured by Google Pakistan" />
 </p>
 
-I am a **BS Information Technology graduate** (Shaheed Benazir Bhutto University, December 2026, **CGPA 3.89**) and founder of **UpSkillz Solutions**. I build dependable, explainable data and automation systems, and have delivered **70+ client projects** across CRM architecture, API integration, workflow automation, and data-driven growth operations.
+I am a **BS Information Technology graduate** (Shaheed Benazir Bhutto University, December 2026, **CGPA 3.89**) and founder of **UpSkillz Solutions**. I build dependable, explainable data and automation systems, and have worked on **70+ client projects** across CRM architecture, API integration, workflow automation, and data-driven growth operations.
 
-My academic interests sit at the intersection of **software systems, data analytics, applied AI, and decision-support tools**. I am preparing for a Master's programme (Fall 2027) and currently contribute to volunteer research collaborations in LLM-based decision support and deepfake detection.
+My academic interests sit at the intersection of **software systems, data analytics, applied AI, and decision-support tools**. I am preparing for a Master's programme (Fall 2027) and currently contribute to volunteer research collaborations with university faculty in applied machine learning, LLM-based decision support, fraud detection, medical image analysis and deepfake detection.
 
 ## Featured Engineering Work
 
 | Project | What it demonstrates |
 |---|---|
 | [CommentPulse](https://github.com/muhammmadtanveer/commentpulse) | Live comment-intelligence product for Facebook & Instagram: topics, repeated questions, gist summaries and predictions |
-| AI-Powered Digital Marketing Assistant (final-year project) | FastAPI + PostgreSQL backend, LangChain/Ollama content generation, scikit-learn campaign-success prediction, Meta Graph API |
+| AI-Powered Digital Marketing Assistant (final-year project) | FastAPI + PostgreSQL backend, LangChain/Ollama content generation, scikit-learn campaign-success prediction |
 | [Campaign Intelligence Lab](https://github.com/muhammmadtanveer/campaign-intelligence-lab) | KPI analytics, A/B-test readouts, anomaly detection, reproducible reporting |
 | [CRM Webhook Reliability Lab](https://github.com/muhammmadtanveer/crm-webhook-reliability-lab) | HMAC verification, idempotency, event validation, operational routing |
 | [Privacy-Aware Data Profiler](https://github.com/muhammmadtanveer/privacy-aware-data-profiler) | Data quality, potential PII detection, risk scoring, safe-data workflows |
@@ -34,14 +34,14 @@ Python · FastAPI · PostgreSQL · JavaScript · HTML/CSS · API integration · 
 LangChain · Ollama / local LLMs · scikit-learn · Google Analytics · A/B testing · Incrementality · Performance measurement
 
 **Automation & CRM architecture**  
-GoHighLevel · Zapier · Make · CRM workflows · Lead routing · Meta Graph API · Event-driven integrations
+GoHighLevel · Zapier · Make · CRM workflows · Lead routing · Meta Ads · Event-driven integrations
 
 ## Recognition
 
 - **PAFLA National Recognition Award 2026** — Top 50 Freelancers, Pakistan
 - Featured by **Google Pakistan** and **DigiSkills.pk**
 - **Aspire Leaders Program** Cohort 4 graduate (Aspire Institute)
-- Top Rated freelancer on **Upwork**, 70+ projects delivered
+- Top Rated freelancer on **Upwork**, worked on 70+ projects
 
 ## Certifications
 

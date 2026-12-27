@@ -25,6 +25,16 @@ My academic interests sit at the intersection of **software systems, data analyt
 | [Incrementality Experiment Planner](https://github.com/muhammmadtanveer/incrementality-experiment-planner) | Sample-size planning, holdout experiments, statistical lift analysis |
 | [Explainable Lead-Scoring Engine](https://github.com/muhammmadtanveer/explainable-lead-scoring-engine) | Transparent rules, reason codes, consent-aware CRM decision support |
 
+## Current Research
+
+I am currently collaborating on applied machine-learning research, including:
+
+- **Fraud detection** — time-split (chronological) validation of autoencoder + Random Forest models
+- **LLM + multi-criteria decision-making** — whether LLMs can replicate human expert preference weights (TOPSIS/VIKOR)
+- **Dental image detection** — hybrid deep-learning object detection with group-aware split integrity auditing
+- **Deepfake detection** — volunteer research for South Asian contexts
+- **Evidence-grounded marketing recommendations** — campaign analytics with machine-learning predictions (from my final-year project)
+
 ## Technical Focus
 
 **Data & software systems**  
